@@ -1,4 +1,4 @@
-##### Phase 1 of app - Initial setup
+#### Phase 1 of app - Initial setup
 learning curve from previous stage: 3/10
 Problem to solve: proof of concept
 A user can complete “data topics” and a skills wheel will be responsive to these changes, but the wheel will reset each time the page loads
