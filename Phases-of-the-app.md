@@ -26,7 +26,7 @@ We will need a username or unique code that the user can use to get data specifi
 The site will be hosted by heroku and heroku from now on
 
 #### Phase 4 of app - Setting up a username and password securely
-learning curve from previous stage: 6/10
+learning curve from previous stage: 5/10
 
 Problem to solve: People are more used to setting both user and password
 
